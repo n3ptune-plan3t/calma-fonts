@@ -20,9 +20,9 @@ fc-cache -fv
 
 ## Posters
 
-- `posters/01-calma-hero.png`
-- `posters/02-calma-specimen.png`
-- `posters/03-calma-weights.png`
+![Calma Hero](posters/01-calma-hero.png)
+![Calma Specimen](posters/02-calma-specimen.png)
+![Calma Weights](posters/03-calma-weights.png)
 
 ## Credits & License
 
