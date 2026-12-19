@@ -7,8 +7,8 @@ A small personal fork of Ubuntu Sans and Ubuntu Sans Mono.
 ## What Changed
 
 - **Calma Sans:** Barred capital `I` (with aligned accents), tighter line spacing, weight-matched underlines, and `← ↑ → ↓` arrows.
-- **Calma Mono:** Descending lowercase `χ` (static & variable), slightly wider hyphen `-`, weight-matched underlines, and `← ↑ → ↓` arrows.
-- **Calma Serif:** Low-contrast serif (`Regular`–`Bold`, `Italic`, `Bold Italic`) with merged single outlines and vertical beaks on `T`, `E`, `F`, `L`, `Z`, and `z`.
+- **Calma Mono:** Descending lowercase `χ (chi)` (static & variable), slightly wider hyphen `-`, weight-matched underlines, and `← ↑ → ↓` arrows.
+- **Calma Serif:** Low-contrast serif (`Regular`–`Bold`, `Italic`, `Bold Italic`) with merged single outlines and vertical beaks.
 
 ## Install
 
