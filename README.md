@@ -2,7 +2,7 @@
 
 A small personal fork of Ubuntu Sans and Ubuntu Sans Mono.
 
-![calma](posters/01-calma-hero.png)
+![calma](posters/04-calma-cover.png)
 
 ## What Changed
 
@@ -23,6 +23,7 @@ fc-cache -fv
 ![Calma Hero](posters/01-calma-hero.png)
 ![Calma Specimen](posters/02-calma-specimen.png)
 ![Calma Weights](posters/03-calma-weights.png)
+![Calma All_in_One](posters/05-the-quick-brown-fox.png)
 
 ## Credits & License
 
